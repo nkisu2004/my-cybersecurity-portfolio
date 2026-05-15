@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  /* Pitch Blue Foundation */
+  --background: #000b1a; 
+  --foreground: #e2e8f0;
+  
+  /* Cyber Accent Colors */
+  --cyber-blue: #00d4ff;
+  --cyber-border: rgba(0, 212, 255, 0.2);
+  --terminal-bg: rgba(0, 0, 0, 0.6);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cyber: var(--cyber-blue);
+  --color-border-cyber: var(--cyber-border);
+}
+
+/* Force Dark Mode aesthetic regardless of system settings */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-mono), ui-monospace, monospace; /* Prioritize Mono for the cyber feel */
+  overflow-x: hidden;
+}
+
+/* Custom selection color to match your brand */
+::selection {
+  background-color: var(--cyber-blue);
+  color: #000b1a;
+}
+
+/* Smooth scrolling for navigation anchors */
+html {
+  scroll-behavior: smooth;
+}
